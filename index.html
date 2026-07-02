@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expanse Tracker App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <!-- Sidebar text -->
+        <aside class="sideBar">
+            <div class="sidebarheading">
+                <span class="coinlogo"></span>
+                <span class="coinheading">Expanse Tracker</span>
+            </div>
+
+            <nav>
+                <ul>
+                    <li>Dashboard</li>
+                    <li>Transection</li>
+                    <li>Add transection</li>
+                    <li>Catagories</li>
+                    <li>Reports</li>
+                    <li>Setting</li>
+                </ul>
+            </nav>
+            <div class="darkMode">
+                Darkmode
+                <input type="checkbox" name="tik" id="tik">
+            </div>
+            <div class="profile">
+                <img src="" alt="no">
+                <div class="imgtext">
+                    <h3>Asim Abbasi</h3>
+                    <p>asimabbasi5504@gmail.com</p>
+                </div>
+            </div>
+        </aside>
+
+
+        <!-- Main content -->
+        <div class="main-content">
+            <!-- Header Bar -->
+            <div class="header">
+                <div class="leftHeader">
+                    <h3>Welcome Back Mr...</h3>
+                    <p>Track your income and expanse in one place</p>
+                </div>
+                <div class="rightHeader">
+                    <!-- icon bell -->
+                    <input type="date" name="right" id="Right">
+                </div>
+            </div>
+
+
+            <!-- Card that show Money -->
+            <div class="moneyBox">
+                <div class="leftMoneyBox">
+                    <strong>Total Balance</strong>
+                    <h3 id="totalBalance">00.00</h3>
+                    <p>Income-Expanse</p>
+                </div>
+                <div class="rightMoneyBox">
+                    <button>
+                        <div class="btntext">
+                            <h6>12.6%</h6>
+                            <p>Last month</p>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Summary of 3Cards -->
+            <div class="summaryBoxes">
+                <div class="Card1">
+                    <span class="logoCard1">
+                        <i></i>
+                        <p>Totol income</p>
+                    </span>
+                    <h3 id="totalIncome">50,000.00</h3>
+                    <p>15.3% &nbsp vs last month</p>
+                </div>
+
+                <div class="Card1">
+                    <span class="logoCard1">
+                        <i></i>
+                        <p>Totol Expanse</p>
+                    </span>
+                    <h3 id="totalExpense">40,000.00</h3>
+                    <p>18.3% &nbsp vs last month</p>
+                </div>
+
+                <div class="Card1">
+                    <span class="logoCard1">
+                        <i></i>
+                        <p>Totol Transection</p>
+                    </span>
+                    <h3 id="totalTransaction">28%</h3>
+                    <p>This Month</p>
+                </div>
+            </div>
+
+            <section class="bottom">
+                <div class="leftBox">
+                    <div class="formData">
+
+                        <h2>Add New Transaction</h2>
+
+                        <form id="transactionForm">
+                            <div class="inputBox">
+                                <label for="title">Title</label>
+                                <input type="text" id="title" placeholder="Enter title (Salary, Grocery)">
+                            </div>
+                            <div class="inputBox">
+                                <label for="amount">Amount</label>
+                                <input type="number" id="amount" placeholder="Enter Amount">
+                            </div>
+
+                            <div class="inputBox">
+                                <label>Type</label>
+                                <div class="typeButtons">
+                                    <button type="button" class="incomeBtn">
+                                        Income
+                                    </button>
+                                    <button type="button" class="expenseBtn">
+                                        Expense
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="inputBox">
+                                <label for="date">Date</label>
+                                <input type="date" id="date">
+                            </div>
+                            <div class="inputBox">
+                                <label for="category">Category (Optional)</label>
+                                <select id="category">
+                                    <option>Select Category</option>
+                                    <option>Food</option>
+                                    <option>Shopping</option>
+                                    <option>Salary</option>
+                                    <option>Bills</option>
+                                    <option>Others</option>
+                                </select>
+                            </div>
+
+                            <button class="addBtn" type="submit">
+                                + Add Transaction
+                            </button>
+                        </form>
+                    </div>
+                    <div class="piChart">
+                        <h2>Expense Overview</h2>
+                        <div class="chartArea">
+                            Pie Chart
+                        </div>
+                    </div>
+                </div>
+                <div class="rightBox">
+                    <div class="recentTransaction">
+                        <div class="recentTop">
+                            <h2>Transaction History</h2>
+                            <button>View All</button>
+                        </div>
+                        <div class="transactionList"></div>
+                    </div>
+            </section>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
